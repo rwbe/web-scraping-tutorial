@@ -2,7 +2,6 @@
   "name": "web-scraping-tutorial",
   "version": "1.0.0",
   "description": "Projeto educacional de web scraping em TypeScript",
-  "main": "dist/exemplo-basico.js",
   "scripts": {
     "build": "tsc",
     "exemplo-basico": "ts-node src/exemplo-basico.ts",
@@ -15,7 +14,7 @@
     "educacional",
     "cheerio"
   ],
-  "author": "",
+  "author": "Ricardo Willian",
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^20.10.0",
