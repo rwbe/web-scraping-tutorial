@@ -1,0 +1,29 @@
+{
+  "name": "web-scraping-tutorial",
+  "version": "1.0.0",
+  "description": "Projeto educacional de web scraping em TypeScript",
+  "main": "dist/exemplo-basico.js",
+  "scripts": {
+    "build": "tsc",
+    "exemplo-basico": "ts-node src/exemplo-basico.ts",
+    "exemplo-noticias": "ts-node src/exemplo-noticias.ts",
+    "todos-exemplos": "npm run exemplo-basico && npm run exemplo-noticias"
+  },
+  "keywords": [
+    "web-scraping",
+    "typescript",
+    "educacional",
+    "cheerio"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
