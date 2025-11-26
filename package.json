@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Projeto educacional de web scraping em TypeScript",
   "scripts": {
-    "build": "tsc",
     "exemplo-basico": "ts-node src/exemplo-basico.ts",
     "exemplo-noticias": "ts-node src/exemplo-noticias.ts",
     "todos-exemplos": "npm run exemplo-basico && npm run exemplo-noticias"

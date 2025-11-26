@@ -1,4 +1,16 @@
+# Dependências
 node_modules/
-dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 *.log
+
+# Arquivos de gerenciadores de pacote
+package-lock.json
+yarn.lock
+
+# Build e sistema
+dist/
 .DS_Store
